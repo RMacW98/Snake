@@ -1,0 +1,24 @@
+---
+description: BasicApp Python and web conventions
+globs: **/*.py
+alwaysApply: true
+---
+
+# BasicApp Rules
+
+## Python
+
+- Use Python 3 with standard library where possible (http.server, webbrowser, urllib, threading).
+- Include a shebang and module docstring at the top: `#!/usr/bin/env python3` and a one-line summary.
+- Prefer simple, self-contained scripts over heavy frameworks.
+
+## Web / UI
+
+- Inline HTML/CSS/JS is acceptable for small single-file apps.
+- Use inline styles and vanilla JavaScript—no external frameworks by default.
+- Keep the browser UI responsive and accessible (viewport meta, clear contrast, keyboard hints).
+- The colour scheme should be black and orange predominantly
+
+## Run Instructions
+
+- Document how to run: e.g. `python example.py` or `python -m http.server` in the module docstring.
